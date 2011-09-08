@@ -1,3 +1,6 @@
+
+![nodetoy](http://code.abnoctus.com/nodetoy-128x128.png)
+
 Node Toy is like an instant server-side. Its a REST interface that accepts and returns JSON to any ol’ URL (that starts with /data/),  And it also hosts your HTML etc at /app/
 
 Quite often when developing front end code that calls a JSON interface I create flat files with extension .json and have a local Apache instance serve the files on given URLs with the correct mime/type.  This means you can concentrate on the front end code HTML and JS while the backend is being worked on by someone else, or by you at a later date.
